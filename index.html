@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-M">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Berlian Emas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-frame">
+        <div class="calculator">
+            <input type="text" id="display" readonly>
+            
+            <div class="buttons">
+                <button onclick="clearDisplay()" class="btn operator clear-btn">C</button>
+                <button onclick="deleteLastChar()" class="btn operator del-btn">DEL</button>
+                <button onclick="appendToDisplay('/')" class="btn operator div-btn">/</button>
+                <button onclick="appendToDisplay('*')" class="btn operator mul-btn">*</button>
+                
+                <button onclick="appendToDisplay('7')" class="btn num-btn">7</button>
+                <button onclick="appendToDisplay('8')" class="btn num-btn">8</button>
+                <button onclick="appendToDisplay('9')" class="btn num-btn">9</button>
+                <button onclick="appendToDisplay('-')" class="btn operator sub-btn">-</button>
+                
+                <button onclick="appendToDisplay('4')" class="btn num-btn">4</button>
+                <button onclick="appendToDisplay('5')" class="btn num-btn">5</button>
+                <button onclick="appendToDisplay('6')" class="btn num-btn">6</button>
+                <button onclick="appendToDisplay('+')" class="btn operator add-btn">+</button>
+                
+                <button onclick="appendToDisplay('1')" class="btn num-btn">1</button>
+                <button onclick="appendToDisplay('2')" class="btn num-btn">2</button>
+                <button onclick="appendToDisplay('3')" class="btn num-btn">3</button>
+                <button onclick="calculateResult()" class="btn equals-btn">=</button>
+                
+                <button onclick="appendToDisplay('0')" class="btn num-btn zero-btn">0</button>
+                <button onclick="appendToDisplay('.')" class="btn num-btn dot-btn">.</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
